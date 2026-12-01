@@ -8,7 +8,7 @@
   const storeKey = "kuber_sage_matcha_demo_v1";
   const seedCases = [
     {id:"KU-1024",name:"Asha Nair",city:"Mumbai",amount:48500,dpd:46,missed:2,status:"In progress",risk:"High"},
-    {id:"KU-1028",name:"Kabir Shah",city:"Thane",amount:32700,dpd:28,missed:1,status:"Open",risk:"Medium"},
+    {id:"KU-1028",name:"Jay Shah",city:"Thane",amount:32700,dpd:28,missed:1,status:"Open",risk:"Medium"},
     {id:"KU-1031",name:"Nisha Rao",city:"Navi Mumbai",amount:19200,dpd:12,missed:1,status:"Promise received",risk:"Low"},
     {id:"KU-1035",name:"Ishaan Mehta",city:"Pune",amount:67400,dpd:71,missed:3,status:"Open",risk:"High"},
     {id:"KU-1038",name:"Sara Fernandes",city:"Mumbai",amount:25800,dpd:34,missed:2,status:"In progress",risk:"Medium"},
